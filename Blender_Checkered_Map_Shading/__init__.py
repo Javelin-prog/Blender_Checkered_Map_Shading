@@ -1,5 +1,5 @@
 bl_info = {
-    "name": "UV Tools - Checkered Map - Material Shading",
+    "name": "[JavStud] Checkered Map Shading",
     "author": "'Javelin-prog' Jérôme Noël",
     "version": (1, 1),
     "blender": (4, 0, 0),
